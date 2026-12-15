@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
+
 class GridViewWidget extends StatelessWidget {
-  const GridViewWidget({super.key,});
+  GridViewWidget({super.key,required this.books});
   // we need to add list books and pass it to constructor 
+  List <Map<String,dynamic>> books;
 
 
   @override
@@ -39,7 +41,7 @@ class GridViewWidget extends StatelessWidget {
                   child: const Icon(
                     Icons.book,
                     size: 52,
-                    color: Color(0xFF454575),
+                    color: Colors.blueAccent,
                   ),
                 ),
               ),
